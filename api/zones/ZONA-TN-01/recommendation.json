@@ -1,0 +1,30 @@
+{
+  "zone_id": "ZONA-TN-01",
+  "strategy": "Assisted Natural Regeneration",
+  "species": [
+    {
+      "latin_name": "Melaleuca cajuputi",
+      "common_name": "Gelam",
+      "seedlings_per_ha": 250
+    },
+    {
+      "latin_name": "Shorea balangeran",
+      "common_name": "Belangeran",
+      "seedlings_per_ha": 250
+    }
+  ],
+  "seedlings_per_ha": 500,
+  "total_seedlings": 180796,
+  "actions": [
+    {
+      "step": 1,
+      "action": "Lakukan patroli pencegahan kebakaran",
+      "target_year": 0
+    },
+    {
+      "step": 2,
+      "action": "Dukung regenerasi alami",
+      "target_year": 2
+    }
+  ]
+}

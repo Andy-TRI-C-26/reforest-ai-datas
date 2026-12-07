@@ -1,0 +1,59 @@
+{
+  "id": "ZONA-TN-02",
+  "name": "Seksi Kanal Timur",
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -114.088,
+          -2.354
+        ],
+        [
+          -114.068,
+          -2.353
+        ],
+        [
+          -114.069,
+          -2.368
+        ],
+        [
+          -114.089,
+          -2.369
+        ],
+        [
+          -114.088,
+          -2.354
+        ]
+      ]
+    ]
+  },
+  "area_ha": 367.73718417126497,
+  "nbr_pre": 0.68,
+  "nbr_post": 0.18,
+  "dnbr": 0.5,
+  "ndvi": 0.31,
+  "peat_depth_m": 3.6,
+  "canal_distance_m": 420.0,
+  "water_table_cm": -72.0,
+  "priority": "PRIORITY_1",
+  "severity": "Keparahan Sedang-Tinggi",
+  "observed_at": "2026-11-23",
+  "model_confidence": 0.894,
+  "pixel_count": 0,
+  "prediction_source": "dnbr_threshold_fallback",
+  "model_run_id": 47,
+  "class_share": [
+    0.0,
+    0.0,
+    0.1235,
+    0.642,
+    0.2346
+  ],
+  "origin": "seed_demo",
+  "dnbr_mean": 0.5,
+  "severity_class": 3,
+  "feature_means": {},
+  "area_by_class_ha": {},
+  "last_run_id": 47
+}

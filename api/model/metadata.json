@@ -1,0 +1,30 @@
+{
+  "accuracy_percent": null,
+  "class_labels": [
+    "Tidak Terbakar",
+    "Keparahan Rendah",
+    "Keparahan Sedang-Rendah",
+    "Keparahan Sedang-Tinggi",
+    "Keparahan Tinggi"
+  ],
+  "confidence_score": null,
+  "confusion_matrix": null,
+  "created_at": "2026-12-07T10:00:38.996789+00:00",
+  "data_sources": null,
+  "feature_groups": [],
+  "feature_importance": [],
+  "feature_names": [],
+  "label_source": null,
+  "macro_f1_percent": null,
+  "metric_note": null,
+  "model": "Random Forest",
+  "model_run_id": 47,
+  "reason": "GEE directory data does not contain pre_B4/post_B4 or pre/post subdirectories",
+  "status": "fallback_not_trained",
+  "training_target": null,
+  "validation": null,
+  "warnings": [
+    "No data manifest found: data provenance is not recorded for this run",
+    "No model was trained (GEE directory data does not contain pre_B4/post_B4 or pre/post subdirectories); zones use the dNBR threshold fallback."
+  ]
+}

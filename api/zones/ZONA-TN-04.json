@@ -1,0 +1,59 @@
+{
+  "id": "ZONA-TN-04",
+  "name": "Koridor Riparian Barat",
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -114.103,
+          -2.365
+        ],
+        [
+          -114.104,
+          -2.354
+        ],
+        [
+          -114.119,
+          -2.355
+        ],
+        [
+          -114.119,
+          -2.367
+        ],
+        [
+          -114.103,
+          -2.365
+        ]
+      ]
+    ]
+  },
+  "area_ha": 218.3056121974744,
+  "nbr_pre": 0.7,
+  "nbr_post": 0.55,
+  "dnbr": 0.15,
+  "ndvi": 0.68,
+  "peat_depth_m": 2.8,
+  "canal_distance_m": 980.0,
+  "water_table_cm": -31.0,
+  "priority": "PRIORITY_2",
+  "severity": "Keparahan Sedang-Rendah",
+  "observed_at": "2026-11-23",
+  "model_confidence": 0.894,
+  "pixel_count": 0,
+  "prediction_source": "dnbr_threshold_fallback",
+  "model_run_id": 47,
+  "class_share": [
+    0.1795,
+    0.3183,
+    0.238,
+    0.2003,
+    0.064
+  ],
+  "origin": "seed_demo",
+  "dnbr_mean": 0.15,
+  "severity_class": 2,
+  "feature_means": {},
+  "area_by_class_ha": {},
+  "last_run_id": 47
+}

@@ -1,0 +1,2604 @@
+{
+  "features": [
+    {
+      "geometry": {
+        "coordinates": [
+          114.068617336,
+          -2.328748612
+        ],
+        "type": "Point"
+      },
+      "id": 113,
+      "properties": {
+        "acq_date": "2026-08-26",
+        "acq_time": "",
+        "confidence": "8",
+        "daynight": "",
+        "frp": 8.6,
+        "instrument": "VIIRS",
+        "latitude": -2.3287486124325913,
+        "longitude": 114.0686173362819,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.067166754,
+          -2.310762201
+        ],
+        "type": "Point"
+      },
+      "id": 112,
+      "properties": {
+        "acq_date": "2026-08-26",
+        "acq_time": "",
+        "confidence": "9",
+        "daynight": "",
+        "frp": 29.1,
+        "instrument": "VIIRS",
+        "latitude": -2.3107622005873956,
+        "longitude": 114.06716675430562,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.11655669,
+          -2.364721436
+        ],
+        "type": "Point"
+      },
+      "id": 111,
+      "properties": {
+        "acq_date": "2026-08-25",
+        "acq_time": "",
+        "confidence": "8",
+        "daynight": "",
+        "frp": 11.700000000000001,
+        "instrument": "VIIRS",
+        "latitude": -2.3647214361229825,
+        "longitude": 114.11655669010105,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.107555819,
+          -2.364721436
+        ],
+        "type": "Point"
+      },
+      "id": 110,
+      "properties": {
+        "acq_date": "2026-08-24",
+        "acq_time": "",
+        "confidence": "9",
+        "daynight": "",
+        "frp": 29.700000000000003,
+        "instrument": "VIIRS",
+        "latitude": -2.3647214361229825,
+        "longitude": 114.10755581925896,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.076167279,
+          -2.310762201
+        ],
+        "type": "Point"
+      },
+      "id": 109,
+      "properties": {
+        "acq_date": "2026-08-21",
+        "acq_time": "",
+        "confidence": "8",
+        "daynight": "",
+        "frp": 9.600000000000001,
+        "instrument": "VIIRS",
+        "latitude": -2.3107622005873956,
+        "longitude": 114.07616727910128,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.097816794,
+          -2.35572823
+        ],
+        "type": "Point"
+      },
+      "id": 108,
+      "properties": {
+        "acq_date": "2026-08-20",
+        "acq_time": "",
+        "confidence": "8",
+        "daynight": "",
+        "frp": 9.3,
+        "instrument": "VIIRS",
+        "latitude": -2.3557282302003846,
+        "longitude": 114.09781679414002,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.076167279,
+          -2.310762201
+        ],
+        "type": "Point"
+      },
+      "id": 107,
+      "properties": {
+        "acq_date": "2026-08-20",
+        "acq_time": "",
+        "confidence": "9",
+        "daynight": "",
+        "frp": 16.900000000000002,
+        "instrument": "VIIRS",
+        "latitude": -2.3107622005873956,
+        "longitude": 114.07616727910128,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.097816794,
+          -2.35572823
+        ],
+        "type": "Point"
+      },
+      "id": 106,
+      "properties": {
+        "acq_date": "2026-08-19",
+        "acq_time": "",
+        "confidence": "8",
+        "daynight": "",
+        "frp": 6.7,
+        "instrument": "VIIRS",
+        "latitude": -2.3557282302003846,
+        "longitude": 114.09781679414002,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.088815982,
+          -2.35572823
+        ],
+        "type": "Point"
+      },
+      "id": 105,
+      "properties": {
+        "acq_date": "2026-08-19",
+        "acq_time": "",
+        "confidence": "9",
+        "daynight": "",
+        "frp": 27.400000000000002,
+        "instrument": "VIIRS",
+        "latitude": -2.3557282302003846,
+        "longitude": 114.08881598152857,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.088080706,
+          -2.346735024
+        ],
+        "type": "Point"
+      },
+      "id": 104,
+      "properties": {
+        "acq_date": "2026-08-19",
+        "acq_time": "",
+        "confidence": "9",
+        "daynight": "",
+        "frp": 11.9,
+        "instrument": "VIIRS",
+        "latitude": -2.3467350242777867,
+        "longitude": 114.08808070577629,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.085891799,
+          -2.319755407
+        ],
+        "type": "Point"
+      },
+      "id": 103,
+      "properties": {
+        "acq_date": "2026-08-19",
+        "acq_time": "",
+        "confidence": "9",
+        "daynight": "",
+        "frp": 11.5,
+        "instrument": "VIIRS",
+        "latitude": -2.3197554065099935,
+        "longitude": 114.08589179937742,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.085167804,
+          -2.310762201
+        ],
+        "type": "Point"
+      },
+      "id": 102,
+      "properties": {
+        "acq_date": "2026-08-19",
+        "acq_time": "",
+        "confidence": "8",
+        "daynight": "",
+        "frp": 25.900000000000002,
+        "instrument": "VIIRS",
+        "latitude": -2.3107622005873956,
+        "longitude": 114.08516780389692,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.076167279,
+          -2.310762201
+        ],
+        "type": "Point"
+      },
+      "id": 101,
+      "properties": {
+        "acq_date": "2026-08-19",
+        "acq_time": "",
+        "confidence": "8",
+        "daynight": "",
+        "frp": 7.1000000000000005,
+        "instrument": "VIIRS",
+        "latitude": -2.3107622005873956,
+        "longitude": 114.07616727910128,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.084446628,
+          -2.301768995
+        ],
+        "type": "Point"
+      },
+      "id": 100,
+      "properties": {
+        "acq_date": "2026-08-19",
+        "acq_time": "",
+        "confidence": "8",
+        "daynight": "",
+        "frp": 25.900000000000002,
+        "instrument": "VIIRS",
+        "latitude": -2.3017689946647977,
+        "longitude": 114.08444662826011,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.097816794,
+          -2.35572823
+        ],
+        "type": "Point"
+      },
+      "id": 99,
+      "properties": {
+        "acq_date": "2026-08-18",
+        "acq_time": "",
+        "confidence": "9",
+        "daynight": "",
+        "frp": 9.0,
+        "instrument": "VIIRS",
+        "latitude": -2.3557282302003846,
+        "longitude": 114.09781679414002,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.088815982,
+          -2.35572823
+        ],
+        "type": "Point"
+      },
+      "id": 98,
+      "properties": {
+        "acq_date": "2026-08-18",
+        "acq_time": "",
+        "confidence": "9",
+        "daynight": "",
+        "frp": 16.0,
+        "instrument": "VIIRS",
+        "latitude": -2.3557282302003846,
+        "longitude": 114.08881598152857,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.088080706,
+          -2.346735024
+        ],
+        "type": "Point"
+      },
+      "id": 97,
+      "properties": {
+        "acq_date": "2026-08-18",
+        "acq_time": "",
+        "confidence": "8",
+        "daynight": "",
+        "frp": 7.0,
+        "instrument": "VIIRS",
+        "latitude": -2.3467350242777867,
+        "longitude": 114.08808070577629,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.078347553,
+          -2.337741818
+        ],
+        "type": "Point"
+      },
+      "id": 96,
+      "properties": {
+        "acq_date": "2026-08-18",
+        "acq_time": "",
+        "confidence": "8",
+        "daynight": "",
+        "frp": 7.800000000000001,
+        "instrument": "VIIRS",
+        "latitude": -2.337741818355189,
+        "longitude": 114.07834755340954,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.094168329,
+          -2.310762201
+        ],
+        "type": "Point"
+      },
+      "id": 95,
+      "properties": {
+        "acq_date": "2026-08-18",
+        "acq_time": "",
+        "confidence": "8",
+        "daynight": "",
+        "frp": 8.6,
+        "instrument": "VIIRS",
+        "latitude": -2.3107622005873956,
+        "longitude": 114.09416832869258,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.085167804,
+          -2.310762201
+        ],
+        "type": "Point"
+      },
+      "id": 94,
+      "properties": {
+        "acq_date": "2026-08-18",
+        "acq_time": "",
+        "confidence": "7",
+        "daynight": "",
+        "frp": 8.8,
+        "instrument": "VIIRS",
+        "latitude": -2.3107622005873956,
+        "longitude": 114.08516780389692,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.076167279,
+          -2.310762201
+        ],
+        "type": "Point"
+      },
+      "id": 93,
+      "properties": {
+        "acq_date": "2026-08-18",
+        "acq_time": "",
+        "confidence": "8",
+        "daynight": "",
+        "frp": 10.0,
+        "instrument": "VIIRS",
+        "latitude": -2.3107622005873956,
+        "longitude": 114.07616727910128,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.07544616,
+          -2.301768995
+        ],
+        "type": "Point"
+      },
+      "id": 92,
+      "properties": {
+        "acq_date": "2026-08-18",
+        "acq_time": "",
+        "confidence": "9",
+        "daynight": "",
+        "frp": 18.1,
+        "instrument": "VIIRS",
+        "latitude": -2.3017689946647977,
+        "longitude": 114.0754461603602,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.083728272,
+          -2.292775789
+        ],
+        "type": "Point"
+      },
+      "id": 91,
+      "properties": {
+        "acq_date": "2026-08-18",
+        "acq_time": "",
+        "confidence": "9",
+        "daynight": "",
+        "frp": 13.100000000000001,
+        "instrument": "VIIRS",
+        "latitude": -2.2927757887422,
+        "longitude": 114.08372827237795,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.11655669,
+          -2.364721436
+        ],
+        "type": "Point"
+      },
+      "id": 90,
+      "properties": {
+        "acq_date": "2026-08-17",
+        "acq_time": "",
+        "confidence": "8",
+        "daynight": "",
+        "frp": 13.4,
+        "instrument": "VIIRS",
+        "latitude": -2.3647214361229825,
+        "longitude": 114.11655669010105,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.079079951,
+          -2.346735024
+        ],
+        "type": "Point"
+      },
+      "id": 89,
+      "properties": {
+        "acq_date": "2026-08-17",
+        "acq_time": "",
+        "confidence": "9",
+        "daynight": "",
+        "frp": 15.8,
+        "instrument": "VIIRS",
+        "latitude": -2.3467350242777867,
+        "longitude": 114.07907995117299,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.078347553,
+          -2.337741818
+        ],
+        "type": "Point"
+      },
+      "id": 88,
+      "properties": {
+        "acq_date": "2026-08-17",
+        "acq_time": "",
+        "confidence": "9",
+        "daynight": "",
+        "frp": 15.8,
+        "instrument": "VIIRS",
+        "latitude": -2.337741818355189,
+        "longitude": 114.07834755340954,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.085891799,
+          -2.319755407
+        ],
+        "type": "Point"
+      },
+      "id": 87,
+      "properties": {
+        "acq_date": "2026-08-17",
+        "acq_time": "",
+        "confidence": "9",
+        "daynight": "",
+        "frp": 86.60000000000001,
+        "instrument": "VIIRS",
+        "latitude": -2.3197554065099935,
+        "longitude": 114.08589179937742,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.103168853,
+          -2.310762201
+        ],
+        "type": "Point"
+      },
+      "id": 86,
+      "properties": {
+        "acq_date": "2026-08-17",
+        "acq_time": "",
+        "confidence": "8",
+        "daynight": "",
+        "frp": 20.700000000000003,
+        "instrument": "VIIRS",
+        "latitude": -2.3107622005873956,
+        "longitude": 114.10316885348823,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.085167804,
+          -2.310762201
+        ],
+        "type": "Point"
+      },
+      "id": 85,
+      "properties": {
+        "acq_date": "2026-08-17",
+        "acq_time": "",
+        "confidence": "8",
+        "daynight": "",
+        "frp": 18.0,
+        "instrument": "VIIRS",
+        "latitude": -2.3107622005873956,
+        "longitude": 114.08516780389692,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.103168853,
+          -2.310762201
+        ],
+        "type": "Point"
+      },
+      "id": 84,
+      "properties": {
+        "acq_date": "2026-08-15",
+        "acq_time": "",
+        "confidence": "9",
+        "daynight": "",
+        "frp": 20.6,
+        "instrument": "VIIRS",
+        "latitude": -2.3107622005873956,
+        "longitude": 114.10316885348823,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.078347553,
+          -2.337741818
+        ],
+        "type": "Point"
+      },
+      "id": 83,
+      "properties": {
+        "acq_date": "2026-08-14",
+        "acq_time": "",
+        "confidence": "8",
+        "daynight": "",
+        "frp": 5.300000000000001,
+        "instrument": "VIIRS",
+        "latitude": -2.337741818355189,
+        "longitude": 114.07834755340954,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.106817607,
+          -2.35572823
+        ],
+        "type": "Point"
+      },
+      "id": 82,
+      "properties": {
+        "acq_date": "2026-08-13",
+        "acq_time": "",
+        "confidence": "8",
+        "daynight": "",
+        "frp": 3.9000000000000004,
+        "instrument": "VIIRS",
+        "latitude": -2.3557282302003846,
+        "longitude": 114.10681760675146,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.097816794,
+          -2.35572823
+        ],
+        "type": "Point"
+      },
+      "id": 81,
+      "properties": {
+        "acq_date": "2026-08-13",
+        "acq_time": "",
+        "confidence": "8",
+        "daynight": "",
+        "frp": 4.4,
+        "instrument": "VIIRS",
+        "latitude": -2.3557282302003846,
+        "longitude": 114.09781679414002,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.078347553,
+          -2.337741818
+        ],
+        "type": "Point"
+      },
+      "id": 80,
+      "properties": {
+        "acq_date": "2026-08-13",
+        "acq_time": "",
+        "confidence": "8",
+        "daynight": "",
+        "frp": 4.7,
+        "instrument": "VIIRS",
+        "latitude": -2.337741818355189,
+        "longitude": 114.07834755340954,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.077473911,
+          -2.326968665
+        ],
+        "type": "Point"
+      },
+      "id": 79,
+      "properties": {
+        "acq_date": "2026-08-12",
+        "acq_time": "",
+        "confidence": "9",
+        "daynight": "",
+        "frp": 12.700000000000001,
+        "instrument": "VIIRS",
+        "latitude": -2.326968665137433,
+        "longitude": 114.07747391079397,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.076747711,
+          -2.317975459
+        ],
+        "type": "Point"
+      },
+      "id": 78,
+      "properties": {
+        "acq_date": "2026-08-12",
+        "acq_time": "",
+        "confidence": "8",
+        "daynight": "",
+        "frp": 22.400000000000002,
+        "instrument": "VIIRS",
+        "latitude": -2.3179754592148356,
+        "longitude": 114.07674771080909,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.077617976,
+          -2.328748612
+        ],
+        "type": "Point"
+      },
+      "id": 77,
+      "properties": {
+        "acq_date": "2026-08-11",
+        "acq_time": "",
+        "confidence": "8",
+        "daynight": "",
+        "frp": 11.200000000000001,
+        "instrument": "VIIRS",
+        "latitude": -2.3287486124325913,
+        "longitude": 114.07761797553644,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.121894127,
+          -2.319755407
+        ],
+        "type": "Point"
+      },
+      "id": 76,
+      "properties": {
+        "acq_date": "2026-08-11",
+        "acq_time": "",
+        "confidence": "8",
+        "daynight": "",
+        "frp": 7.0,
+        "instrument": "VIIRS",
+        "latitude": -2.3197554065099935,
+        "longitude": 114.12189412703283,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.077617976,
+          -2.328748612
+        ],
+        "type": "Point"
+      },
+      "id": 75,
+      "properties": {
+        "acq_date": "2026-08-10",
+        "acq_time": "",
+        "confidence": "8",
+        "daynight": "",
+        "frp": 15.0,
+        "instrument": "VIIRS",
+        "latitude": -2.3287486124325913,
+        "longitude": 114.07761797553644,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.093447096,
+          -2.301768995
+        ],
+        "type": "Point"
+      },
+      "id": 74,
+      "properties": {
+        "acq_date": "2026-08-10",
+        "acq_time": "",
+        "confidence": "9",
+        "daynight": "",
+        "frp": 27.3,
+        "instrument": "VIIRS",
+        "latitude": -2.3017689946647977,
+        "longitude": 114.09344709616002,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.106817607,
+          -2.35572823
+        ],
+        "type": "Point"
+      },
+      "id": 73,
+      "properties": {
+        "acq_date": "2026-08-09",
+        "acq_time": "",
+        "confidence": "8",
+        "daynight": "",
+        "frp": 4.7,
+        "instrument": "VIIRS",
+        "latitude": -2.3557282302003846,
+        "longitude": 114.10681760675146,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.097816794,
+          -2.35572823
+        ],
+        "type": "Point"
+      },
+      "id": 72,
+      "properties": {
+        "acq_date": "2026-08-09",
+        "acq_time": "",
+        "confidence": "8",
+        "daynight": "",
+        "frp": 6.7,
+        "instrument": "VIIRS",
+        "latitude": -2.3557282302003846,
+        "longitude": 114.09781679414002,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.078347553,
+          -2.337741818
+        ],
+        "type": "Point"
+      },
+      "id": 71,
+      "properties": {
+        "acq_date": "2026-08-09",
+        "acq_time": "",
+        "confidence": "8",
+        "daynight": "",
+        "frp": 9.600000000000001,
+        "instrument": "VIIRS",
+        "latitude": -2.337741818355189,
+        "longitude": 114.07834755340954,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.11655669,
+          -2.364721436
+        ],
+        "type": "Point"
+      },
+      "id": 70,
+      "properties": {
+        "acq_date": "2026-08-08",
+        "acq_time": "",
+        "confidence": "8",
+        "daynight": "",
+        "frp": 12.5,
+        "instrument": "VIIRS",
+        "latitude": -2.3647214361229825,
+        "longitude": 114.11655669010105,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.107555819,
+          -2.364721436
+        ],
+        "type": "Point"
+      },
+      "id": 69,
+      "properties": {
+        "acq_date": "2026-08-08",
+        "acq_time": "",
+        "confidence": "8",
+        "daynight": "",
+        "frp": 5.5,
+        "instrument": "VIIRS",
+        "latitude": -2.3647214361229825,
+        "longitude": 114.10755581925896,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.115818419,
+          -2.35572823
+        ],
+        "type": "Point"
+      },
+      "id": 68,
+      "properties": {
+        "acq_date": "2026-08-08",
+        "acq_time": "",
+        "confidence": "8",
+        "daynight": "",
+        "frp": 12.5,
+        "instrument": "VIIRS",
+        "latitude": -2.3557282302003846,
+        "longitude": 114.11581841936291,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.106817607,
+          -2.35572823
+        ],
+        "type": "Point"
+      },
+      "id": 67,
+      "properties": {
+        "acq_date": "2026-08-08",
+        "acq_time": "",
+        "confidence": "9",
+        "daynight": "",
+        "frp": 14.5,
+        "instrument": "VIIRS",
+        "latitude": -2.3557282302003846,
+        "longitude": 114.10681760675146,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.097816794,
+          -2.35572823
+        ],
+        "type": "Point"
+      },
+      "id": 66,
+      "properties": {
+        "acq_date": "2026-08-08",
+        "acq_time": "",
+        "confidence": "9",
+        "daynight": "",
+        "frp": 8.1,
+        "instrument": "VIIRS",
+        "latitude": -2.3557282302003846,
+        "longitude": 114.09781679414002,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.078347553,
+          -2.337741818
+        ],
+        "type": "Point"
+      },
+      "id": 65,
+      "properties": {
+        "acq_date": "2026-08-08",
+        "acq_time": "",
+        "confidence": "9",
+        "daynight": "",
+        "frp": 22.200000000000003,
+        "instrument": "VIIRS",
+        "latitude": -2.337741818355189,
+        "longitude": 114.07834755340954,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.125557561,
+          -2.364721436
+        ],
+        "type": "Point"
+      },
+      "id": 64,
+      "properties": {
+        "acq_date": "2026-08-07",
+        "acq_time": "",
+        "confidence": "9",
+        "daynight": "",
+        "frp": 12.0,
+        "instrument": "VIIRS",
+        "latitude": -2.3647214361229825,
+        "longitude": 114.12555756094315,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.11655669,
+          -2.364721436
+        ],
+        "type": "Point"
+      },
+      "id": 63,
+      "properties": {
+        "acq_date": "2026-08-07",
+        "acq_time": "",
+        "confidence": "9",
+        "daynight": "",
+        "frp": 82.2,
+        "instrument": "VIIRS",
+        "latitude": -2.3647214361229825,
+        "longitude": 114.11655669010105,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.124819232,
+          -2.35572823
+        ],
+        "type": "Point"
+      },
+      "id": 62,
+      "properties": {
+        "acq_date": "2026-08-07",
+        "acq_time": "",
+        "confidence": "9",
+        "daynight": "",
+        "frp": 12.0,
+        "instrument": "VIIRS",
+        "latitude": -2.3557282302003846,
+        "longitude": 114.12481923197436,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.115818419,
+          -2.35572823
+        ],
+        "type": "Point"
+      },
+      "id": 61,
+      "properties": {
+        "acq_date": "2026-08-07",
+        "acq_time": "",
+        "confidence": "9",
+        "daynight": "",
+        "frp": 82.2,
+        "instrument": "VIIRS",
+        "latitude": -2.3557282302003846,
+        "longitude": 114.11581841936291,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.106817607,
+          -2.35572823
+        ],
+        "type": "Point"
+      },
+      "id": 60,
+      "properties": {
+        "acq_date": "2026-08-07",
+        "acq_time": "",
+        "confidence": "8",
+        "daynight": "",
+        "frp": 9.200000000000001,
+        "instrument": "VIIRS",
+        "latitude": -2.3557282302003846,
+        "longitude": 114.10681760675146,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.107555819,
+          -2.364721436
+        ],
+        "type": "Point"
+      },
+      "id": 59,
+      "properties": {
+        "acq_date": "2026-08-02",
+        "acq_time": "",
+        "confidence": "9",
+        "daynight": "",
+        "frp": 27.0,
+        "instrument": "VIIRS",
+        "latitude": -2.3647214361229825,
+        "longitude": 114.10755581925896,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.098554948,
+          -2.364721436
+        ],
+        "type": "Point"
+      },
+      "id": 58,
+      "properties": {
+        "acq_date": "2026-08-02",
+        "acq_time": "",
+        "confidence": "8",
+        "daynight": "",
+        "frp": 13.600000000000001,
+        "instrument": "VIIRS",
+        "latitude": -2.3647214361229825,
+        "longitude": 114.0985549484169,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.107555819,
+          -2.364721436
+        ],
+        "type": "Point"
+      },
+      "id": 57,
+      "properties": {
+        "acq_date": "2026-08-01",
+        "acq_time": "",
+        "confidence": "8",
+        "daynight": "",
+        "frp": 10.9,
+        "instrument": "VIIRS",
+        "latitude": -2.3647214361229825,
+        "longitude": 114.10755581925896,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.097816794,
+          -2.35572823
+        ],
+        "type": "Point"
+      },
+      "id": 56,
+      "properties": {
+        "acq_date": "2026-08-01",
+        "acq_time": "",
+        "confidence": "8",
+        "daynight": "",
+        "frp": 10.200000000000001,
+        "instrument": "VIIRS",
+        "latitude": -2.3557282302003846,
+        "longitude": 114.09781679414002,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.088815982,
+          -2.35572823
+        ],
+        "type": "Point"
+      },
+      "id": 55,
+      "properties": {
+        "acq_date": "2026-08-01",
+        "acq_time": "",
+        "confidence": "8",
+        "daynight": "",
+        "frp": 10.700000000000001,
+        "instrument": "VIIRS",
+        "latitude": -2.3557282302003846,
+        "longitude": 114.08881598152857,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.09708146,
+          -2.346735024
+        ],
+        "type": "Point"
+      },
+      "id": 54,
+      "properties": {
+        "acq_date": "2026-08-01",
+        "acq_time": "",
+        "confidence": "8",
+        "daynight": "",
+        "frp": 10.200000000000001,
+        "instrument": "VIIRS",
+        "latitude": -2.3467350242777867,
+        "longitude": 114.0970814603796,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.088080706,
+          -2.346735024
+        ],
+        "type": "Point"
+      },
+      "id": 53,
+      "properties": {
+        "acq_date": "2026-08-01",
+        "acq_time": "",
+        "confidence": "8",
+        "daynight": "",
+        "frp": 10.700000000000001,
+        "instrument": "VIIRS",
+        "latitude": -2.3467350242777867,
+        "longitude": 114.08808070577629,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.078347553,
+          -2.337741818
+        ],
+        "type": "Point"
+      },
+      "id": 52,
+      "properties": {
+        "acq_date": "2026-08-01",
+        "acq_time": "",
+        "confidence": "8",
+        "daynight": "",
+        "frp": 9.4,
+        "instrument": "VIIRS",
+        "latitude": -2.337741818355189,
+        "longitude": 114.07834755340954,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.107555819,
+          -2.364721436
+        ],
+        "type": "Point"
+      },
+      "id": 51,
+      "properties": {
+        "acq_date": "2026-07-31",
+        "acq_time": "",
+        "confidence": "8",
+        "daynight": "",
+        "frp": 12.8,
+        "instrument": "VIIRS",
+        "latitude": -2.3647214361229825,
+        "longitude": 114.10755581925896,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.088080706,
+          -2.346735024
+        ],
+        "type": "Point"
+      },
+      "id": 50,
+      "properties": {
+        "acq_date": "2026-07-31",
+        "acq_time": "",
+        "confidence": "8",
+        "daynight": "",
+        "frp": 6.7,
+        "instrument": "VIIRS",
+        "latitude": -2.3467350242777867,
+        "longitude": 114.08808070577629,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.079079951,
+          -2.346735024
+        ],
+        "type": "Point"
+      },
+      "id": 49,
+      "properties": {
+        "acq_date": "2026-07-31",
+        "acq_time": "",
+        "confidence": "8",
+        "daynight": "",
+        "frp": 13.3,
+        "instrument": "VIIRS",
+        "latitude": -2.3467350242777867,
+        "longitude": 114.07907995117299,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.078347553,
+          -2.337741818
+        ],
+        "type": "Point"
+      },
+      "id": 48,
+      "properties": {
+        "acq_date": "2026-07-31",
+        "acq_time": "",
+        "confidence": "8",
+        "daynight": "",
+        "frp": 13.3,
+        "instrument": "VIIRS",
+        "latitude": -2.337741818355189,
+        "longitude": 114.07834755340954,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.11655669,
+          -2.364721436
+        ],
+        "type": "Point"
+      },
+      "id": 47,
+      "properties": {
+        "acq_date": "2026-07-29",
+        "acq_time": "",
+        "confidence": "9",
+        "daynight": "",
+        "frp": 34.300000000000004,
+        "instrument": "VIIRS",
+        "latitude": -2.3647214361229825,
+        "longitude": 114.11655669010105,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.107555819,
+          -2.364721436
+        ],
+        "type": "Point"
+      },
+      "id": 46,
+      "properties": {
+        "acq_date": "2026-07-29",
+        "acq_time": "",
+        "confidence": "9",
+        "daynight": "",
+        "frp": 22.8,
+        "instrument": "VIIRS",
+        "latitude": -2.3647214361229825,
+        "longitude": 114.10755581925896,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.086618615,
+          -2.328748612
+        ],
+        "type": "Point"
+      },
+      "id": 45,
+      "properties": {
+        "acq_date": "2026-07-29",
+        "acq_time": "",
+        "confidence": "9",
+        "daynight": "",
+        "frp": 23.900000000000002,
+        "instrument": "VIIRS",
+        "latitude": -2.3287486124325913,
+        "longitude": 114.08661861479096,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.077617976,
+          -2.328748612
+        ],
+        "type": "Point"
+      },
+      "id": 44,
+      "properties": {
+        "acq_date": "2026-07-29",
+        "acq_time": "",
+        "confidence": "8",
+        "daynight": "",
+        "frp": 14.200000000000001,
+        "instrument": "VIIRS",
+        "latitude": -2.3287486124325913,
+        "longitude": 114.07761797553644,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.047011317,
+          -2.283782583
+        ],
+        "type": "Point"
+      },
+      "id": 43,
+      "properties": {
+        "acq_date": "2026-07-29",
+        "acq_time": "",
+        "confidence": "8",
+        "daynight": "",
+        "frp": 4.5,
+        "instrument": "VIIRS",
+        "latitude": -2.283782582819602,
+        "longitude": 114.04701131705849,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.08734825,
+          -2.337741818
+        ],
+        "type": "Point"
+      },
+      "id": 42,
+      "properties": {
+        "acq_date": "2026-07-28",
+        "acq_time": "",
+        "confidence": "8",
+        "daynight": "",
+        "frp": 6.7,
+        "instrument": "VIIRS",
+        "latitude": -2.337741818355189,
+        "longitude": 114.08734825022722,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.047726627,
+          -2.292775789
+        ],
+        "type": "Point"
+      },
+      "id": 41,
+      "properties": {
+        "acq_date": "2026-07-27",
+        "acq_time": "",
+        "confidence": "9",
+        "daynight": "",
+        "frp": 26.3,
+        "instrument": "VIIRS",
+        "latitude": -2.2927757887422,
+        "longitude": 114.04772662747136,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.047011317,
+          -2.283782583
+        ],
+        "type": "Point"
+      },
+      "id": 40,
+      "properties": {
+        "acq_date": "2026-07-27",
+        "acq_time": "",
+        "confidence": "8",
+        "daynight": "",
+        "frp": 12.600000000000001,
+        "instrument": "VIIRS",
+        "latitude": -2.283782582819602,
+        "longitude": 114.04701131705849,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.11655669,
+          -2.364721436
+        ],
+        "type": "Point"
+      },
+      "id": 39,
+      "properties": {
+        "acq_date": "2026-07-26",
+        "acq_time": "",
+        "confidence": "9",
+        "daynight": "",
+        "frp": 39.900000000000006,
+        "instrument": "VIIRS",
+        "latitude": -2.3647214361229825,
+        "longitude": 114.11655669010105,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.106082215,
+          -2.346735024
+        ],
+        "type": "Point"
+      },
+      "id": 38,
+      "properties": {
+        "acq_date": "2026-07-26",
+        "acq_time": "",
+        "confidence": "9",
+        "daynight": "",
+        "frp": 63.1,
+        "instrument": "VIIRS",
+        "latitude": -2.3467350242777867,
+        "longitude": 114.10608221498292,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.105349644,
+          -2.337741818
+        ],
+        "type": "Point"
+      },
+      "id": 37,
+      "properties": {
+        "acq_date": "2026-07-26",
+        "acq_time": "",
+        "confidence": "9",
+        "daynight": "",
+        "frp": 33.1,
+        "instrument": "VIIRS",
+        "latitude": -2.337741818355189,
+        "longitude": 114.10534964386257,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.047726627,
+          -2.292775789
+        ],
+        "type": "Point"
+      },
+      "id": 36,
+      "properties": {
+        "acq_date": "2026-07-26",
+        "acq_time": "",
+        "confidence": "9",
+        "daynight": "",
+        "frp": 22.5,
+        "instrument": "VIIRS",
+        "latitude": -2.2927757887422,
+        "longitude": 114.04772662747136,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.047011317,
+          -2.283782583
+        ],
+        "type": "Point"
+      },
+      "id": 35,
+      "properties": {
+        "acq_date": "2026-07-26",
+        "acq_time": "",
+        "confidence": "9",
+        "daynight": "",
+        "frp": 22.5,
+        "instrument": "VIIRS",
+        "latitude": -2.283782582819602,
+        "longitude": 114.04701131705849,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.11655669,
+          -2.364721436
+        ],
+        "type": "Point"
+      },
+      "id": 34,
+      "properties": {
+        "acq_date": "2026-07-25",
+        "acq_time": "",
+        "confidence": "9",
+        "daynight": "",
+        "frp": 62.400000000000006,
+        "instrument": "VIIRS",
+        "latitude": -2.3647214361229825,
+        "longitude": 114.11655669010105,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.107555819,
+          -2.364721436
+        ],
+        "type": "Point"
+      },
+      "id": 33,
+      "properties": {
+        "acq_date": "2026-07-25",
+        "acq_time": "",
+        "confidence": "9",
+        "daynight": "",
+        "frp": 29.1,
+        "instrument": "VIIRS",
+        "latitude": -2.3647214361229825,
+        "longitude": 114.10755581925896,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.115818419,
+          -2.35572823
+        ],
+        "type": "Point"
+      },
+      "id": 32,
+      "properties": {
+        "acq_date": "2026-07-25",
+        "acq_time": "",
+        "confidence": "8",
+        "daynight": "",
+        "frp": 15.0,
+        "instrument": "VIIRS",
+        "latitude": -2.3557282302003846,
+        "longitude": 114.11581841936291,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.106817607,
+          -2.35572823
+        ],
+        "type": "Point"
+      },
+      "id": 31,
+      "properties": {
+        "acq_date": "2026-07-25",
+        "acq_time": "",
+        "confidence": "9",
+        "daynight": "",
+        "frp": 22.1,
+        "instrument": "VIIRS",
+        "latitude": -2.3557282302003846,
+        "longitude": 114.10681760675146,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.097816794,
+          -2.35572823
+        ],
+        "type": "Point"
+      },
+      "id": 30,
+      "properties": {
+        "acq_date": "2026-07-25",
+        "acq_time": "",
+        "confidence": "9",
+        "daynight": "",
+        "frp": 16.7,
+        "instrument": "VIIRS",
+        "latitude": -2.3557282302003846,
+        "longitude": 114.09781679414002,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.11508297,
+          -2.346735024
+        ],
+        "type": "Point"
+      },
+      "id": 29,
+      "properties": {
+        "acq_date": "2026-07-25",
+        "acq_time": "",
+        "confidence": "8",
+        "daynight": "",
+        "frp": 37.6,
+        "instrument": "VIIRS",
+        "latitude": -2.3467350242777867,
+        "longitude": 114.11508296958623,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.106082215,
+          -2.346735024
+        ],
+        "type": "Point"
+      },
+      "id": 28,
+      "properties": {
+        "acq_date": "2026-07-25",
+        "acq_time": "",
+        "confidence": "8",
+        "daynight": "",
+        "frp": 37.6,
+        "instrument": "VIIRS",
+        "latitude": -2.3467350242777867,
+        "longitude": 114.10608221498292,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.09708146,
+          -2.346735024
+        ],
+        "type": "Point"
+      },
+      "id": 27,
+      "properties": {
+        "acq_date": "2026-07-25",
+        "acq_time": "",
+        "confidence": "9",
+        "daynight": "",
+        "frp": 37.9,
+        "instrument": "VIIRS",
+        "latitude": -2.3467350242777867,
+        "longitude": 114.0970814603796,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.105349644,
+          -2.337741818
+        ],
+        "type": "Point"
+      },
+      "id": 26,
+      "properties": {
+        "acq_date": "2026-07-25",
+        "acq_time": "",
+        "confidence": "9",
+        "daynight": "",
+        "frp": 31.0,
+        "instrument": "VIIRS",
+        "latitude": -2.337741818355189,
+        "longitude": 114.10534964386257,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.096348947,
+          -2.337741818
+        ],
+        "type": "Point"
+      },
+      "id": 25,
+      "properties": {
+        "acq_date": "2026-07-25",
+        "acq_time": "",
+        "confidence": "9",
+        "daynight": "",
+        "frp": 128.70000000000002,
+        "instrument": "VIIRS",
+        "latitude": -2.337741818355189,
+        "longitude": 114.09634894704489,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.104619893,
+          -2.328748612
+        ],
+        "type": "Point"
+      },
+      "id": 24,
+      "properties": {
+        "acq_date": "2026-07-25",
+        "acq_time": "",
+        "confidence": "8",
+        "daynight": "",
+        "frp": 14.9,
+        "instrument": "VIIRS",
+        "latitude": -2.3287486124325913,
+        "longitude": 114.1046198933,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.107555819,
+          -2.364721436
+        ],
+        "type": "Point"
+      },
+      "id": 23,
+      "properties": {
+        "acq_date": "2026-07-24",
+        "acq_time": "",
+        "confidence": "9",
+        "daynight": "",
+        "frp": 18.6,
+        "instrument": "VIIRS",
+        "latitude": -2.3647214361229825,
+        "longitude": 114.10755581925896,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.106817607,
+          -2.35572823
+        ],
+        "type": "Point"
+      },
+      "id": 22,
+      "properties": {
+        "acq_date": "2026-07-24",
+        "acq_time": "",
+        "confidence": "9",
+        "daynight": "",
+        "frp": 18.400000000000002,
+        "instrument": "VIIRS",
+        "latitude": -2.3557282302003846,
+        "longitude": 114.10681760675146,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.097816794,
+          -2.35572823
+        ],
+        "type": "Point"
+      },
+      "id": 21,
+      "properties": {
+        "acq_date": "2026-07-24",
+        "acq_time": "",
+        "confidence": "8",
+        "daynight": "",
+        "frp": 9.0,
+        "instrument": "VIIRS",
+        "latitude": -2.3557282302003846,
+        "longitude": 114.09781679414002,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.11508297,
+          -2.346735024
+        ],
+        "type": "Point"
+      },
+      "id": 20,
+      "properties": {
+        "acq_date": "2026-07-24",
+        "acq_time": "",
+        "confidence": "7",
+        "daynight": "",
+        "frp": 5.300000000000001,
+        "instrument": "VIIRS",
+        "latitude": -2.3467350242777867,
+        "longitude": 114.11508296958623,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.106082215,
+          -2.346735024
+        ],
+        "type": "Point"
+      },
+      "id": 19,
+      "properties": {
+        "acq_date": "2026-07-24",
+        "acq_time": "",
+        "confidence": "9",
+        "daynight": "",
+        "frp": 49.2,
+        "instrument": "VIIRS",
+        "latitude": -2.3467350242777867,
+        "longitude": 114.10608221498292,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.09708146,
+          -2.346735024
+        ],
+        "type": "Point"
+      },
+      "id": 18,
+      "properties": {
+        "acq_date": "2026-07-24",
+        "acq_time": "",
+        "confidence": "7",
+        "daynight": "",
+        "frp": 3.8000000000000003,
+        "instrument": "VIIRS",
+        "latitude": -2.3467350242777867,
+        "longitude": 114.0970814603796,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.105349644,
+          -2.337741818
+        ],
+        "type": "Point"
+      },
+      "id": 17,
+      "properties": {
+        "acq_date": "2026-07-24",
+        "acq_time": "",
+        "confidence": "9",
+        "daynight": "",
+        "frp": 89.2,
+        "instrument": "VIIRS",
+        "latitude": -2.337741818355189,
+        "longitude": 114.10534964386257,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.096348947,
+          -2.337741818
+        ],
+        "type": "Point"
+      },
+      "id": 16,
+      "properties": {
+        "acq_date": "2026-07-24",
+        "acq_time": "",
+        "confidence": "7",
+        "daynight": "",
+        "frp": 9.200000000000001,
+        "instrument": "VIIRS",
+        "latitude": -2.337741818355189,
+        "longitude": 114.09634894704489,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.113620533,
+          -2.328748612
+        ],
+        "type": "Point"
+      },
+      "id": 15,
+      "properties": {
+        "acq_date": "2026-07-24",
+        "acq_time": "",
+        "confidence": "7",
+        "daynight": "",
+        "frp": 5.7,
+        "instrument": "VIIRS",
+        "latitude": -2.3287486124325913,
+        "longitude": 114.11362053255452,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.103892963,
+          -2.319755407
+        ],
+        "type": "Point"
+      },
+      "id": 14,
+      "properties": {
+        "acq_date": "2026-07-24",
+        "acq_time": "",
+        "confidence": "9",
+        "daynight": "",
+        "frp": 16.1,
+        "instrument": "VIIRS",
+        "latitude": -2.3197554065099935,
+        "longitude": 114.10389296320511,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.115818419,
+          -2.35572823
+        ],
+        "type": "Point"
+      },
+      "id": 13,
+      "properties": {
+        "acq_date": "2026-07-23",
+        "acq_time": "",
+        "confidence": "8",
+        "daynight": "",
+        "frp": 5.9,
+        "instrument": "VIIRS",
+        "latitude": -2.3557282302003846,
+        "longitude": 114.11581841936291,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.106817607,
+          -2.35572823
+        ],
+        "type": "Point"
+      },
+      "id": 12,
+      "properties": {
+        "acq_date": "2026-07-23",
+        "acq_time": "",
+        "confidence": "9",
+        "daynight": "",
+        "frp": 16.900000000000002,
+        "instrument": "VIIRS",
+        "latitude": -2.3557282302003846,
+        "longitude": 114.10681760675146,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.106082215,
+          -2.346735024
+        ],
+        "type": "Point"
+      },
+      "id": 11,
+      "properties": {
+        "acq_date": "2026-07-23",
+        "acq_time": "",
+        "confidence": "9",
+        "daynight": "",
+        "frp": 80.30000000000001,
+        "instrument": "VIIRS",
+        "latitude": -2.3467350242777867,
+        "longitude": 114.10608221498292,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.09708146,
+          -2.346735024
+        ],
+        "type": "Point"
+      },
+      "id": 10,
+      "properties": {
+        "acq_date": "2026-07-23",
+        "acq_time": "",
+        "confidence": "9",
+        "daynight": "",
+        "frp": 12.5,
+        "instrument": "VIIRS",
+        "latitude": -2.3467350242777867,
+        "longitude": 114.0970814603796,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.105349644,
+          -2.337741818
+        ],
+        "type": "Point"
+      },
+      "id": 9,
+      "properties": {
+        "acq_date": "2026-07-23",
+        "acq_time": "",
+        "confidence": "8",
+        "daynight": "",
+        "frp": 13.200000000000001,
+        "instrument": "VIIRS",
+        "latitude": -2.337741818355189,
+        "longitude": 114.10534964386257,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.113620533,
+          -2.328748612
+        ],
+        "type": "Point"
+      },
+      "id": 8,
+      "properties": {
+        "acq_date": "2026-07-23",
+        "acq_time": "",
+        "confidence": "9",
+        "daynight": "",
+        "frp": 37.1,
+        "instrument": "VIIRS",
+        "latitude": -2.3287486124325913,
+        "longitude": 114.11362053255452,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.104619893,
+          -2.328748612
+        ],
+        "type": "Point"
+      },
+      "id": 7,
+      "properties": {
+        "acq_date": "2026-07-23",
+        "acq_time": "",
+        "confidence": "9",
+        "daynight": "",
+        "frp": 7.9,
+        "instrument": "VIIRS",
+        "latitude": -2.3287486124325913,
+        "longitude": 114.1046198933,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.112893545,
+          -2.319755407
+        ],
+        "type": "Point"
+      },
+      "id": 6,
+      "properties": {
+        "acq_date": "2026-07-23",
+        "acq_time": "",
+        "confidence": "9",
+        "daynight": "",
+        "frp": 19.700000000000003,
+        "instrument": "VIIRS",
+        "latitude": -2.3197554065099935,
+        "longitude": 114.11289354511896,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.103892963,
+          -2.319755407
+        ],
+        "type": "Point"
+      },
+      "id": 5,
+      "properties": {
+        "acq_date": "2026-07-23",
+        "acq_time": "",
+        "confidence": "8",
+        "daynight": "",
+        "frp": 4.7,
+        "instrument": "VIIRS",
+        "latitude": -2.3197554065099935,
+        "longitude": 114.10389296320511,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.106817607,
+          -2.35572823
+        ],
+        "type": "Point"
+      },
+      "id": 4,
+      "properties": {
+        "acq_date": "2026-07-22",
+        "acq_time": "",
+        "confidence": "8",
+        "daynight": "",
+        "frp": 8.8,
+        "instrument": "VIIRS",
+        "latitude": -2.3557282302003846,
+        "longitude": 114.10681760675146,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.11508297,
+          -2.346735024
+        ],
+        "type": "Point"
+      },
+      "id": 3,
+      "properties": {
+        "acq_date": "2026-07-22",
+        "acq_time": "",
+        "confidence": "9",
+        "daynight": "",
+        "frp": 17.2,
+        "instrument": "VIIRS",
+        "latitude": -2.3467350242777867,
+        "longitude": 114.11508296958623,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.106082215,
+          -2.346735024
+        ],
+        "type": "Point"
+      },
+      "id": 2,
+      "properties": {
+        "acq_date": "2026-07-22",
+        "acq_time": "",
+        "confidence": "9",
+        "daynight": "",
+        "frp": 17.2,
+        "instrument": "VIIRS",
+        "latitude": -2.3467350242777867,
+        "longitude": 114.10608221498292,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.11508297,
+          -2.346735024
+        ],
+        "type": "Point"
+      },
+      "id": 1,
+      "properties": {
+        "acq_date": "2026-07-21",
+        "acq_time": "",
+        "confidence": "7",
+        "daynight": "",
+        "frp": 55.5,
+        "instrument": "VIIRS",
+        "latitude": -2.3467350242777867,
+        "longitude": 114.11508296958623,
+        "satellite": "VIIRS/SNPP",
+        "source": "GEE_VIIRS"
+      },
+      "type": "Feature"
+    }
+  ],
+  "type": "FeatureCollection"
+}

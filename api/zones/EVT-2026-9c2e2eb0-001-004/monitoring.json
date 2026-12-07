@@ -1,0 +1,290 @@
+{
+  "zone_id": "EVT-2026-9c2e2eb0-001-004",
+  "series": [
+    {
+      "period": "2023 Q1",
+      "month": 0,
+      "restored_ndvi": 0.61,
+      "unrestored_ndvi": 0.58,
+      "restored_nbr": 0.48,
+      "unrestored_nbr": 0.45,
+      "baseline_ndvi": 0.68
+    },
+    {
+      "period": "2023 Q3",
+      "month": 0,
+      "restored_ndvi": 0.12,
+      "unrestored_ndvi": 0.16,
+      "restored_nbr": -0.34,
+      "unrestored_nbr": -0.29,
+      "baseline_ndvi": 0.68
+    },
+    {
+      "period": "2024 Q1",
+      "month": 0,
+      "restored_ndvi": 0.25,
+      "unrestored_ndvi": 0.22,
+      "restored_nbr": -0.12,
+      "unrestored_nbr": -0.15,
+      "baseline_ndvi": 0.68
+    },
+    {
+      "period": "2024 Q3",
+      "month": 0,
+      "restored_ndvi": 0.39,
+      "unrestored_ndvi": 0.29,
+      "restored_nbr": 0.08,
+      "unrestored_nbr": -0.04,
+      "baseline_ndvi": 0.68
+    },
+    {
+      "period": "2025 Q1",
+      "month": 0,
+      "restored_ndvi": 0.48,
+      "unrestored_ndvi": 0.34,
+      "restored_nbr": 0.21,
+      "unrestored_nbr": 0.02,
+      "baseline_ndvi": 0.68
+    },
+    {
+      "period": "2025 Q3",
+      "month": 0,
+      "restored_ndvi": 0.56,
+      "unrestored_ndvi": 0.38,
+      "restored_nbr": 0.34,
+      "unrestored_nbr": 0.07,
+      "baseline_ndvi": 0.68
+    },
+    {
+      "period": "2026 Q1",
+      "month": 0,
+      "restored_ndvi": 0.63,
+      "unrestored_ndvi": 0.41,
+      "restored_nbr": 0.43,
+      "unrestored_nbr": 0.11,
+      "baseline_ndvi": 0.68
+    }
+  ],
+  "monthly_series": [
+    {
+      "period": "B1",
+      "month": 1,
+      "restored_ndvi": 0.204,
+      "unrestored_ndvi": 0.166,
+      "restored_nbr": -0.28600000000000003,
+      "unrestored_nbr": -0.29,
+      "baseline_ndvi": 0.68
+    },
+    {
+      "period": "B2",
+      "month": 2,
+      "restored_ndvi": 0.228,
+      "unrestored_ndvi": 0.182,
+      "restored_nbr": -0.252,
+      "unrestored_nbr": -0.29,
+      "baseline_ndvi": 0.68
+    },
+    {
+      "period": "B3",
+      "month": 3,
+      "restored_ndvi": 0.252,
+      "unrestored_ndvi": 0.198,
+      "restored_nbr": -0.218,
+      "unrestored_nbr": -0.29,
+      "baseline_ndvi": 0.68
+    },
+    {
+      "period": "B4",
+      "month": 4,
+      "restored_ndvi": 0.252,
+      "unrestored_ndvi": 0.21400000000000002,
+      "restored_nbr": -0.184,
+      "unrestored_nbr": -0.29,
+      "baseline_ndvi": 0.68
+    },
+    {
+      "period": "B5",
+      "month": 5,
+      "restored_ndvi": 0.276,
+      "unrestored_ndvi": 0.21,
+      "restored_nbr": -0.15,
+      "unrestored_nbr": -0.29,
+      "baseline_ndvi": 0.68
+    },
+    {
+      "period": "B6",
+      "month": 6,
+      "restored_ndvi": 0.3,
+      "unrestored_ndvi": 0.226,
+      "restored_nbr": -0.11599999999999999,
+      "unrestored_nbr": -0.29,
+      "baseline_ndvi": 0.68
+    },
+    {
+      "period": "B7",
+      "month": 7,
+      "restored_ndvi": 0.324,
+      "unrestored_ndvi": 0.242,
+      "restored_nbr": -0.08199999999999999,
+      "unrestored_nbr": -0.29,
+      "baseline_ndvi": 0.68
+    },
+    {
+      "period": "B8",
+      "month": 8,
+      "restored_ndvi": 0.32399999999999995,
+      "unrestored_ndvi": 0.258,
+      "restored_nbr": -0.04799999999999999,
+      "unrestored_nbr": -0.29,
+      "baseline_ndvi": 0.68
+    },
+    {
+      "period": "B9",
+      "month": 9,
+      "restored_ndvi": 0.348,
+      "unrestored_ndvi": 0.274,
+      "restored_nbr": -0.013999999999999957,
+      "unrestored_nbr": -0.29,
+      "baseline_ndvi": 0.68
+    },
+    {
+      "period": "B10",
+      "month": 10,
+      "restored_ndvi": 0.372,
+      "unrestored_ndvi": 0.27,
+      "restored_nbr": 0.020000000000000018,
+      "unrestored_nbr": -0.29,
+      "baseline_ndvi": 0.68
+    },
+    {
+      "period": "B11",
+      "month": 11,
+      "restored_ndvi": 0.396,
+      "unrestored_ndvi": 0.28600000000000003,
+      "restored_nbr": 0.05399999999999999,
+      "unrestored_nbr": -0.29,
+      "baseline_ndvi": 0.68
+    },
+    {
+      "period": "B12",
+      "month": 12,
+      "restored_ndvi": 0.39599999999999996,
+      "unrestored_ndvi": 0.30200000000000005,
+      "restored_nbr": 0.08800000000000002,
+      "unrestored_nbr": -0.29,
+      "baseline_ndvi": 0.68
+    },
+    {
+      "period": "B13",
+      "month": 13,
+      "restored_ndvi": 0.42,
+      "unrestored_ndvi": 0.318,
+      "restored_nbr": 0.12200000000000005,
+      "unrestored_nbr": -0.29,
+      "baseline_ndvi": 0.68
+    },
+    {
+      "period": "B14",
+      "month": 14,
+      "restored_ndvi": 0.444,
+      "unrestored_ndvi": 0.334,
+      "restored_nbr": 0.15600000000000003,
+      "unrestored_nbr": -0.29,
+      "baseline_ndvi": 0.68
+    },
+    {
+      "period": "B15",
+      "month": 15,
+      "restored_ndvi": 0.46799999999999997,
+      "unrestored_ndvi": 0.32999999999999996,
+      "restored_nbr": 0.19,
+      "unrestored_nbr": -0.29,
+      "baseline_ndvi": 0.68
+    },
+    {
+      "period": "B16",
+      "month": 16,
+      "restored_ndvi": 0.46799999999999997,
+      "unrestored_ndvi": 0.346,
+      "restored_nbr": 0.22400000000000003,
+      "unrestored_nbr": -0.29,
+      "baseline_ndvi": 0.68
+    },
+    {
+      "period": "B17",
+      "month": 17,
+      "restored_ndvi": 0.492,
+      "unrestored_ndvi": 0.362,
+      "restored_nbr": 0.25800000000000006,
+      "unrestored_nbr": -0.29,
+      "baseline_ndvi": 0.68
+    },
+    {
+      "period": "B18",
+      "month": 18,
+      "restored_ndvi": 0.516,
+      "unrestored_ndvi": 0.378,
+      "restored_nbr": 0.2920000000000001,
+      "unrestored_nbr": -0.29,
+      "baseline_ndvi": 0.68
+    },
+    {
+      "period": "B19",
+      "month": 19,
+      "restored_ndvi": 0.54,
+      "unrestored_ndvi": 0.394,
+      "restored_nbr": 0.326,
+      "unrestored_nbr": -0.29,
+      "baseline_ndvi": 0.68
+    },
+    {
+      "period": "B20",
+      "month": 20,
+      "restored_ndvi": 0.54,
+      "unrestored_ndvi": 0.39,
+      "restored_nbr": 0.36000000000000004,
+      "unrestored_nbr": -0.29,
+      "baseline_ndvi": 0.68
+    },
+    {
+      "period": "B21",
+      "month": 21,
+      "restored_ndvi": 0.564,
+      "unrestored_ndvi": 0.406,
+      "restored_nbr": 0.3940000000000001,
+      "unrestored_nbr": -0.29,
+      "baseline_ndvi": 0.68
+    },
+    {
+      "period": "B22",
+      "month": 22,
+      "restored_ndvi": 0.588,
+      "unrestored_ndvi": 0.42200000000000004,
+      "restored_nbr": 0.428,
+      "unrestored_nbr": -0.29,
+      "baseline_ndvi": 0.68
+    },
+    {
+      "period": "B23",
+      "month": 23,
+      "restored_ndvi": 0.612,
+      "unrestored_ndvi": 0.43800000000000006,
+      "restored_nbr": 0.462,
+      "unrestored_nbr": -0.29,
+      "baseline_ndvi": 0.68
+    },
+    {
+      "period": "B24",
+      "month": 24,
+      "restored_ndvi": 0.6119999999999999,
+      "unrestored_ndvi": 0.45400000000000007,
+      "restored_nbr": 0.49600000000000005,
+      "unrestored_nbr": -0.29,
+      "baseline_ndvi": 0.68
+    }
+  ],
+  "total_impacted_ha": 5073.160809917064,
+  "canopy_recovery_percent": null,
+  "peat_health_index": null,
+  "recovery_status": "Pemulihan Progresif"
+}

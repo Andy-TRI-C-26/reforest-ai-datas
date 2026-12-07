@@ -1,0 +1,59 @@
+{
+  "id": "ZONA-TN-03",
+  "name": "Hutan Gambut Tengah",
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -114.102,
+          -2.338
+        ],
+        [
+          -114.083,
+          -2.337
+        ],
+        [
+          -114.084,
+          -2.352
+        ],
+        [
+          -114.103,
+          -2.352
+        ],
+        [
+          -114.102,
+          -2.338
+        ]
+      ]
+    ]
+  },
+  "area_ha": 338.2236551065758,
+  "nbr_pre": 0.75,
+  "nbr_post": 0.39,
+  "dnbr": 0.36,
+  "ndvi": 0.52,
+  "peat_depth_m": 5.1,
+  "canal_distance_m": 760.0,
+  "water_table_cm": -48.0,
+  "priority": "PRIORITY_3",
+  "severity": "Tidak Terbakar",
+  "observed_at": "2026-11-23",
+  "model_confidence": 0.894,
+  "pixel_count": 0,
+  "prediction_source": "dnbr_threshold_fallback",
+  "model_run_id": 47,
+  "class_share": [
+    0.9083,
+    0.069,
+    0.0227,
+    0.0,
+    0.0
+  ],
+  "origin": "seed_demo",
+  "dnbr_mean": 0.36,
+  "severity_class": 0,
+  "feature_means": {},
+  "area_by_class_ha": {},
+  "last_run_id": 47
+}

@@ -1,0 +1,11 @@
+{
+  "zone_id": "ZONA-TN-05",
+  "year": 2,
+  "burn_scar_opacity": 0.7654459575515935,
+  "vegetation_scale": 0.6207130183435842,
+  "canal_blocks_visible": true,
+  "restored_tree_count": 43262,
+  "canopy_recovery_percent": 27.0,
+  "carbon_sequestration_t_per_ha": 5.78588319207453,
+  "water_table_cm": -30.0
+}

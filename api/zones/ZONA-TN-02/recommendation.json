@@ -1,0 +1,30 @@
+{
+  "zone_id": "ZONA-TN-02",
+  "strategy": "Intervensi Hidrologi & Stabilitas Lahan",
+  "species": [
+    {
+      "latin_name": "Melaleuca cajuputi",
+      "common_name": "Gelam",
+      "seedlings_per_ha": 650
+    },
+    {
+      "latin_name": "Shorea balangeran",
+      "common_name": "Belangeran",
+      "seedlings_per_ha": 250
+    }
+  ],
+  "seedlings_per_ha": 900,
+  "total_seedlings": 330963,
+  "actions": [
+    {
+      "step": 1,
+      "action": "Pasang sekat kanal",
+      "target_year": 0
+    },
+    {
+      "step": 2,
+      "action": "Pulihkan tanah dan pantau tinggi muka air tanah",
+      "target_year": 1
+    }
+  ]
+}

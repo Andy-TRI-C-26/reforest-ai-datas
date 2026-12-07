@@ -1,0 +1,59 @@
+{
+  "id": "ZONA-TN-05",
+  "name": "Plot Restorasi Selatan",
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -114.067,
+          -2.37
+        ],
+        [
+          -114.047,
+          -2.369
+        ],
+        [
+          -114.049,
+          -2.384
+        ],
+        [
+          -114.069,
+          -2.385
+        ],
+        [
+          -114.067,
+          -2.37
+        ]
+      ]
+    ]
+  },
+  "area_ha": 366.5031729469173,
+  "nbr_pre": 0.73,
+  "nbr_post": 0.46,
+  "dnbr": 0.27,
+  "ndvi": 0.47,
+  "peat_depth_m": 3.9,
+  "canal_distance_m": 640.0,
+  "water_table_cm": -54.0,
+  "priority": "PRIORITY_1",
+  "severity": "Keparahan Tinggi",
+  "observed_at": "2026-11-23",
+  "model_confidence": 0.894,
+  "pixel_count": 0,
+  "prediction_source": "dnbr_threshold_fallback",
+  "model_run_id": 47,
+  "class_share": [
+    0.0,
+    0.0,
+    0.0315,
+    0.2848,
+    0.6836
+  ],
+  "origin": "seed_demo",
+  "dnbr_mean": 0.27,
+  "severity_class": 4,
+  "feature_means": {},
+  "area_by_class_ha": {},
+  "last_run_id": 47
+}

@@ -1,0 +1,1479 @@
+{
+  "features": [
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              114.068074777,
+              -2.331128162
+            ],
+            [
+              114.068074777,
+              -2.325
+            ],
+            [
+              114.072566354,
+              -2.325
+            ],
+            [
+              114.072566354,
+              -2.326636586
+            ],
+            [
+              114.075,
+              -2.326636586
+            ],
+            [
+              114.075,
+              -2.331128162
+            ],
+            [
+              114.068074777,
+              -2.331128162
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "area_by_class_ha": {},
+        "area_ha": 47.29777187786847,
+        "canal_distance_m": null,
+        "dnbr": null,
+        "event_id": "EVT-2026-9c2e2eb0-001",
+        "feature_means": {},
+        "id": "EVT-2026-9c2e2eb0-001-001",
+        "last_run_id": 47,
+        "model_confidence": null,
+        "model_run_id": 47,
+        "name": "Zona EVT-2026-9c2e2eb0-001-001",
+        "nbr_post": null,
+        "nbr_pre": null,
+        "ndvi": null,
+        "observed_at": "2026-08-23",
+        "origin": "gee_import",
+        "peat_depth_m": null,
+        "pixel_count": 0,
+        "prediction_source": "dnbr_threshold_fallback",
+        "priority": "PRIORITY_2",
+        "priority_label": "Prioritas 2 - Sedang",
+        "severity": "Keparahan Sedang-Rendah",
+        "severity_class": 2,
+        "severity_color": "#eab308",
+        "severity_label": "Keparahan Sedang-Rendah",
+        "water_table_cm": null
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              114.068074777,
+              -2.322145009
+            ],
+            [
+              114.063583201,
+              -2.322145009
+            ],
+            [
+              114.063583201,
+              -2.317653433
+            ],
+            [
+              114.068074777,
+              -2.317653433
+            ],
+            [
+              114.068074777,
+              -2.31
+            ],
+            [
+              114.075,
+              -2.31
+            ],
+            [
+              114.075,
+              -2.317653433
+            ],
+            [
+              114.072566354,
+              -2.317653433
+            ],
+            [
+              114.072566354,
+              -2.325
+            ],
+            [
+              114.068074777,
+              -2.325
+            ],
+            [
+              114.068074777,
+              -2.322145009
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "area_by_class_ha": {},
+        "area_ha": 130.58588055894822,
+        "canal_distance_m": null,
+        "dnbr": null,
+        "event_id": "EVT-2026-9c2e2eb0-001",
+        "feature_means": {},
+        "id": "EVT-2026-9c2e2eb0-001-002",
+        "last_run_id": 47,
+        "model_confidence": null,
+        "model_run_id": 47,
+        "name": "Zona EVT-2026-9c2e2eb0-001-002",
+        "nbr_post": null,
+        "nbr_pre": null,
+        "ndvi": null,
+        "observed_at": "2026-08-23",
+        "origin": "gee_import",
+        "peat_depth_m": null,
+        "pixel_count": 0,
+        "prediction_source": "dnbr_threshold_fallback",
+        "priority": "PRIORITY_2",
+        "priority_label": "Prioritas 2 - Sedang",
+        "severity": "Keparahan Sedang-Rendah",
+        "severity_class": 2,
+        "severity_color": "#eab308",
+        "severity_label": "Keparahan Sedang-Rendah",
+        "water_table_cm": null
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              114.068074777,
+              -2.30867028
+            ],
+            [
+              114.072566354,
+              -2.30867028
+            ],
+            [
+              114.072566354,
+              -2.304178704
+            ],
+            [
+              114.075,
+              -2.304178704
+            ],
+            [
+              114.075,
+              -2.31
+            ],
+            [
+              114.068074777,
+              -2.31
+            ],
+            [
+              114.068074777,
+              -2.30867028
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "area_by_class_ha": {},
+        "area_ha": 24.770320103167,
+        "canal_distance_m": null,
+        "dnbr": null,
+        "event_id": "EVT-2026-9c2e2eb0-001",
+        "feature_means": {},
+        "id": "EVT-2026-9c2e2eb0-001-003",
+        "last_run_id": 47,
+        "model_confidence": null,
+        "model_run_id": 47,
+        "name": "Zona EVT-2026-9c2e2eb0-001-003",
+        "nbr_post": null,
+        "nbr_pre": null,
+        "ndvi": null,
+        "observed_at": "2026-08-23",
+        "origin": "gee_import",
+        "peat_depth_m": null,
+        "pixel_count": 0,
+        "prediction_source": "dnbr_threshold_fallback",
+        "priority": "PRIORITY_2",
+        "priority_label": "Prioritas 2 - Sedang",
+        "severity": "Keparahan Sedang-Rendah",
+        "severity_class": 2,
+        "severity_color": "#eab308",
+        "severity_label": "Keparahan Sedang-Rendah",
+        "water_table_cm": null
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              114.081549507,
+              -2.344602892
+            ],
+            [
+              114.081549507,
+              -2.340111315
+            ],
+            [
+              114.07705793,
+              -2.340111315
+            ],
+            [
+              114.07705793,
+              -2.34
+            ],
+            [
+              114.086041083,
+              -2.34
+            ],
+            [
+              114.086041083,
+              -2.344602892
+            ],
+            [
+              114.081549507,
+              -2.344602892
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "area_by_class_ha": {},
+        "area_ha": 26.042266696436702,
+        "canal_distance_m": null,
+        "dnbr": null,
+        "event_id": "EVT-2026-9c2e2eb0-001",
+        "feature_means": {},
+        "id": "EVT-2026-9c2e2eb0-001-004",
+        "last_run_id": 47,
+        "model_confidence": null,
+        "model_run_id": 47,
+        "name": "Zona EVT-2026-9c2e2eb0-001-004",
+        "nbr_post": null,
+        "nbr_pre": null,
+        "ndvi": null,
+        "observed_at": "2026-08-23",
+        "origin": "gee_import",
+        "peat_depth_m": null,
+        "pixel_count": 0,
+        "prediction_source": "dnbr_threshold_fallback",
+        "priority": "PRIORITY_2",
+        "priority_label": "Prioritas 2 - Sedang",
+        "severity": "Keparahan Sedang-Rendah",
+        "severity_class": 2,
+        "severity_color": "#eab308",
+        "severity_label": "Keparahan Sedang-Rendah",
+        "water_table_cm": null
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              114.086041083,
+              -2.349094468
+            ],
+            [
+              114.086041083,
+              -2.344602892
+            ],
+            [
+              114.09,
+              -2.344602892
+            ],
+            [
+              114.09,
+              -2.349094468
+            ],
+            [
+              114.086041083,
+              -2.349094468
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "area_by_class_ha": {},
+        "area_ha": 21.86985061634779,
+        "canal_distance_m": null,
+        "dnbr": null,
+        "event_id": "EVT-2026-9c2e2eb0-001",
+        "feature_means": {},
+        "id": "EVT-2026-9c2e2eb0-001-005",
+        "last_run_id": 47,
+        "model_confidence": null,
+        "model_run_id": 47,
+        "name": "Zona EVT-2026-9c2e2eb0-001-005",
+        "nbr_post": null,
+        "nbr_pre": null,
+        "ndvi": null,
+        "observed_at": "2026-08-23",
+        "origin": "gee_import",
+        "peat_depth_m": null,
+        "pixel_count": 0,
+        "prediction_source": "dnbr_threshold_fallback",
+        "priority": "PRIORITY_2",
+        "priority_label": "Prioritas 2 - Sedang",
+        "severity": "Keparahan Sedang-Rendah",
+        "severity_class": 2,
+        "severity_color": "#eab308",
+        "severity_label": "Keparahan Sedang-Rendah",
+        "water_table_cm": null
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              114.07705793,
+              -2.335619739
+            ],
+            [
+              114.081549507,
+              -2.335619739
+            ],
+            [
+              114.081549507,
+              -2.331128162
+            ],
+            [
+              114.09,
+              -2.331128162
+            ],
+            [
+              114.09,
+              -2.335619739
+            ],
+            [
+              114.086041083,
+              -2.335619739
+            ],
+            [
+              114.086041083,
+              -2.34
+            ],
+            [
+              114.07705793,
+              -2.34
+            ],
+            [
+              114.07705793,
+              -2.335619739
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "area_by_class_ha": {},
+        "area_ha": 95.07785121088475,
+        "canal_distance_m": null,
+        "dnbr": null,
+        "event_id": "EVT-2026-9c2e2eb0-001",
+        "feature_means": {},
+        "id": "EVT-2026-9c2e2eb0-001-006",
+        "last_run_id": 47,
+        "model_confidence": null,
+        "model_run_id": 47,
+        "name": "Zona EVT-2026-9c2e2eb0-001-006",
+        "nbr_post": null,
+        "nbr_pre": null,
+        "ndvi": null,
+        "observed_at": "2026-08-23",
+        "origin": "gee_import",
+        "peat_depth_m": null,
+        "pixel_count": 0,
+        "prediction_source": "dnbr_threshold_fallback",
+        "priority": "PRIORITY_2",
+        "priority_label": "Prioritas 2 - Sedang",
+        "severity": "Keparahan Sedang-Rendah",
+        "severity_class": 2,
+        "severity_color": "#eab308",
+        "severity_label": "Keparahan Sedang-Rendah",
+        "water_table_cm": null
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              114.07705793,
+              -2.325
+            ],
+            [
+              114.09,
+              -2.325
+            ],
+            [
+              114.09,
+              -2.326636586
+            ],
+            [
+              114.07705793,
+              -2.326636586
+            ],
+            [
+              114.07705793,
+              -2.325
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "area_by_class_ha": {},
+        "area_ha": 26.05070663074851,
+        "canal_distance_m": null,
+        "dnbr": null,
+        "event_id": "EVT-2026-9c2e2eb0-001",
+        "feature_means": {},
+        "id": "EVT-2026-9c2e2eb0-001-007",
+        "last_run_id": 47,
+        "model_confidence": null,
+        "model_run_id": 47,
+        "name": "Zona EVT-2026-9c2e2eb0-001-007",
+        "nbr_post": null,
+        "nbr_pre": null,
+        "ndvi": null,
+        "observed_at": "2026-08-23",
+        "origin": "gee_import",
+        "peat_depth_m": null,
+        "pixel_count": 0,
+        "prediction_source": "dnbr_threshold_fallback",
+        "priority": "PRIORITY_2",
+        "priority_label": "Prioritas 2 - Sedang",
+        "severity": "Keparahan Sedang-Rendah",
+        "severity_class": 2,
+        "severity_color": "#eab308",
+        "severity_label": "Keparahan Sedang-Rendah",
+        "water_table_cm": null
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              114.075,
+              -2.31
+            ],
+            [
+              114.09,
+              -2.31
+            ],
+            [
+              114.09,
+              -2.325
+            ],
+            [
+              114.07705793,
+              -2.325
+            ],
+            [
+              114.07705793,
+              -2.317653433
+            ],
+            [
+              114.075,
+              -2.317653433
+            ],
+            [
+              114.075,
+              -2.31
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "area_by_class_ha": {},
+        "area_ha": 258.13868799616324,
+        "canal_distance_m": null,
+        "dnbr": null,
+        "event_id": "EVT-2026-9c2e2eb0-001",
+        "feature_means": {},
+        "id": "EVT-2026-9c2e2eb0-001-008",
+        "last_run_id": 47,
+        "model_confidence": null,
+        "model_run_id": 47,
+        "name": "Zona EVT-2026-9c2e2eb0-001-008",
+        "nbr_post": null,
+        "nbr_pre": null,
+        "ndvi": null,
+        "observed_at": "2026-08-23",
+        "origin": "gee_import",
+        "peat_depth_m": null,
+        "pixel_count": 0,
+        "prediction_source": "dnbr_threshold_fallback",
+        "priority": "PRIORITY_2",
+        "priority_label": "Prioritas 2 - Sedang",
+        "severity": "Keparahan Sedang-Rendah",
+        "severity_class": 2,
+        "severity_color": "#eab308",
+        "severity_label": "Keparahan Sedang-Rendah",
+        "water_table_cm": null
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              114.075,
+              -2.304178704
+            ],
+            [
+              114.081549507,
+              -2.304178704
+            ],
+            [
+              114.081549507,
+              -2.299687127
+            ],
+            [
+              114.09,
+              -2.299687127
+            ],
+            [
+              114.09,
+              -2.31
+            ],
+            [
+              114.075,
+              -2.31
+            ],
+            [
+              114.075,
+              -2.304178704
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "area_by_class_ha": {},
+        "area_ha": 154.08118613161741,
+        "canal_distance_m": null,
+        "dnbr": null,
+        "event_id": "EVT-2026-9c2e2eb0-001",
+        "feature_means": {},
+        "id": "EVT-2026-9c2e2eb0-001-009",
+        "last_run_id": 47,
+        "model_confidence": null,
+        "model_run_id": 47,
+        "name": "Zona EVT-2026-9c2e2eb0-001-009",
+        "nbr_post": null,
+        "nbr_pre": null,
+        "ndvi": null,
+        "observed_at": "2026-08-23",
+        "origin": "gee_import",
+        "peat_depth_m": null,
+        "pixel_count": 0,
+        "prediction_source": "dnbr_threshold_fallback",
+        "priority": "PRIORITY_2",
+        "priority_label": "Prioritas 2 - Sedang",
+        "severity": "Keparahan Sedang-Rendah",
+        "severity_class": 2,
+        "severity_color": "#eab308",
+        "severity_label": "Keparahan Sedang-Rendah",
+        "water_table_cm": null
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              114.099515812,
+              -2.362569197
+            ],
+            [
+              114.099515812,
+              -2.358077621
+            ],
+            [
+              114.095024236,
+              -2.358077621
+            ],
+            [
+              114.095024236,
+              -2.355
+            ],
+            [
+              114.105,
+              -2.355
+            ],
+            [
+              114.105,
+              -2.362569197
+            ],
+            [
+              114.099515812,
+              -2.362569197
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "area_by_class_ha": {},
+        "area_ha": 68.05515185552984,
+        "canal_distance_m": null,
+        "dnbr": null,
+        "event_id": "EVT-2026-9c2e2eb0-001",
+        "feature_means": {},
+        "id": "EVT-2026-9c2e2eb0-001-010",
+        "last_run_id": 47,
+        "model_confidence": null,
+        "model_run_id": 47,
+        "name": "Zona EVT-2026-9c2e2eb0-001-010",
+        "nbr_post": null,
+        "nbr_pre": null,
+        "ndvi": null,
+        "observed_at": "2026-08-23",
+        "origin": "gee_import",
+        "peat_depth_m": null,
+        "pixel_count": 0,
+        "prediction_source": "dnbr_threshold_fallback",
+        "priority": "PRIORITY_2",
+        "priority_label": "Prioritas 2 - Sedang",
+        "severity": "Keparahan Sedang-Rendah",
+        "severity_class": 2,
+        "severity_color": "#eab308",
+        "severity_label": "Keparahan Sedang-Rendah",
+        "water_table_cm": null
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              114.09,
+              -2.344602892
+            ],
+            [
+              114.09053266,
+              -2.344602892
+            ],
+            [
+              114.09053266,
+              -2.340111315
+            ],
+            [
+              114.095024236,
+              -2.340111315
+            ],
+            [
+              114.095024236,
+              -2.34
+            ],
+            [
+              114.105,
+              -2.34
+            ],
+            [
+              114.105,
+              -2.355
+            ],
+            [
+              114.095024236,
+              -2.355
+            ],
+            [
+              114.095024236,
+              -2.349094468
+            ],
+            [
+              114.09,
+              -2.349094468
+            ],
+            [
+              114.09,
+              -2.344602892
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "area_by_class_ha": {},
+        "area_ha": 236.60549304287508,
+        "canal_distance_m": null,
+        "dnbr": null,
+        "event_id": "EVT-2026-9c2e2eb0-001",
+        "feature_means": {},
+        "id": "EVT-2026-9c2e2eb0-001-011",
+        "last_run_id": 47,
+        "model_confidence": null,
+        "model_run_id": 47,
+        "name": "Zona EVT-2026-9c2e2eb0-001-011",
+        "nbr_post": null,
+        "nbr_pre": null,
+        "ndvi": null,
+        "observed_at": "2026-08-23",
+        "origin": "gee_import",
+        "peat_depth_m": null,
+        "pixel_count": 0,
+        "prediction_source": "dnbr_threshold_fallback",
+        "priority": "PRIORITY_2",
+        "priority_label": "Prioritas 2 - Sedang",
+        "severity": "Keparahan Sedang-Rendah",
+        "severity_class": 2,
+        "severity_color": "#eab308",
+        "severity_label": "Keparahan Sedang-Rendah",
+        "water_table_cm": null
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              114.09,
+              -2.331128162
+            ],
+            [
+              114.09053266,
+              -2.331128162
+            ],
+            [
+              114.09053266,
+              -2.326636586
+            ],
+            [
+              114.09,
+              -2.326636586
+            ],
+            [
+              114.09,
+              -2.325
+            ],
+            [
+              114.095024236,
+              -2.325
+            ],
+            [
+              114.095024236,
+              -2.326636586
+            ],
+            [
+              114.105,
+              -2.326636586
+            ],
+            [
+              114.105,
+              -2.34
+            ],
+            [
+              114.095024236,
+              -2.34
+            ],
+            [
+              114.095024236,
+              -2.335619739
+            ],
+            [
+              114.09,
+              -2.335619739
+            ],
+            [
+              114.09,
+              -2.331128162
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "area_by_class_ha": {},
+        "area_ha": 226.64111468775775,
+        "canal_distance_m": null,
+        "dnbr": null,
+        "event_id": "EVT-2026-9c2e2eb0-001",
+        "feature_means": {},
+        "id": "EVT-2026-9c2e2eb0-001-012",
+        "last_run_id": 47,
+        "model_confidence": null,
+        "model_run_id": 47,
+        "name": "Zona EVT-2026-9c2e2eb0-001-012",
+        "nbr_post": null,
+        "nbr_pre": null,
+        "ndvi": null,
+        "observed_at": "2026-08-23",
+        "origin": "gee_import",
+        "peat_depth_m": null,
+        "pixel_count": 0,
+        "prediction_source": "dnbr_threshold_fallback",
+        "priority": "PRIORITY_2",
+        "priority_label": "Prioritas 2 - Sedang",
+        "severity": "Keparahan Sedang-Rendah",
+        "severity_class": 2,
+        "severity_color": "#eab308",
+        "severity_label": "Keparahan Sedang-Rendah",
+        "water_table_cm": null
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              114.09,
+              -2.31
+            ],
+            [
+              114.105,
+              -2.31
+            ],
+            [
+              114.105,
+              -2.322145009
+            ],
+            [
+              114.104007389,
+              -2.322145009
+            ],
+            [
+              114.104007389,
+              -2.317653433
+            ],
+            [
+              114.099515812,
+              -2.317653433
+            ],
+            [
+              114.099515812,
+              -2.322145009
+            ],
+            [
+              114.095024236,
+              -2.322145009
+            ],
+            [
+              114.095024236,
+              -2.325
+            ],
+            [
+              114.09,
+              -2.325
+            ],
+            [
+              114.09,
+              -2.31
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "area_by_class_ha": {},
+        "area_ha": 216.8915414614614,
+        "canal_distance_m": null,
+        "dnbr": null,
+        "event_id": "EVT-2026-9c2e2eb0-001",
+        "feature_means": {},
+        "id": "EVT-2026-9c2e2eb0-001-013",
+        "last_run_id": 47,
+        "model_confidence": null,
+        "model_run_id": 47,
+        "name": "Zona EVT-2026-9c2e2eb0-001-013",
+        "nbr_post": null,
+        "nbr_pre": null,
+        "ndvi": null,
+        "observed_at": "2026-08-23",
+        "origin": "gee_import",
+        "peat_depth_m": null,
+        "pixel_count": 0,
+        "prediction_source": "dnbr_threshold_fallback",
+        "priority": "PRIORITY_2",
+        "priority_label": "Prioritas 2 - Sedang",
+        "severity": "Keparahan Sedang-Rendah",
+        "severity_class": 2,
+        "severity_color": "#eab308",
+        "severity_label": "Keparahan Sedang-Rendah",
+        "water_table_cm": null
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              114.09,
+              -2.299687127
+            ],
+            [
+              114.095024236,
+              -2.299687127
+            ],
+            [
+              114.095024236,
+              -2.304178704
+            ],
+            [
+              114.105,
+              -2.304178704
+            ],
+            [
+              114.105,
+              -2.31
+            ],
+            [
+              114.09,
+              -2.31
+            ],
+            [
+              114.09,
+              -2.299687127
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "area_by_class_ha": {},
+        "area_ha": 135.15325073821248,
+        "canal_distance_m": null,
+        "dnbr": null,
+        "event_id": "EVT-2026-9c2e2eb0-001",
+        "feature_means": {},
+        "id": "EVT-2026-9c2e2eb0-001-014",
+        "last_run_id": 47,
+        "model_confidence": null,
+        "model_run_id": 47,
+        "name": "Zona EVT-2026-9c2e2eb0-001-014",
+        "nbr_post": null,
+        "nbr_pre": null,
+        "ndvi": null,
+        "observed_at": "2026-08-23",
+        "origin": "gee_import",
+        "peat_depth_m": null,
+        "pixel_count": 0,
+        "prediction_source": "dnbr_threshold_fallback",
+        "priority": "PRIORITY_2",
+        "priority_label": "Prioritas 2 - Sedang",
+        "severity": "Keparahan Sedang-Rendah",
+        "severity_class": 2,
+        "severity_color": "#eab308",
+        "severity_label": "Keparahan Sedang-Rendah",
+        "water_table_cm": null
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              114.105,
+              -2.355
+            ],
+            [
+              114.108498965,
+              -2.355
+            ],
+            [
+              114.108498965,
+              -2.358077621
+            ],
+            [
+              114.112990542,
+              -2.358077621
+            ],
+            [
+              114.112990542,
+              -2.362569197
+            ],
+            [
+              114.105,
+              -2.362569197
+            ],
+            [
+              114.105,
+              -2.355
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "area_by_class_ha": {},
+        "area_ha": 57.385067917515336,
+        "canal_distance_m": null,
+        "dnbr": null,
+        "event_id": "EVT-2026-9c2e2eb0-001",
+        "feature_means": {},
+        "id": "EVT-2026-9c2e2eb0-001-015",
+        "last_run_id": 47,
+        "model_confidence": null,
+        "model_run_id": 47,
+        "name": "Zona EVT-2026-9c2e2eb0-001-015",
+        "nbr_post": null,
+        "nbr_pre": null,
+        "ndvi": null,
+        "observed_at": "2026-08-23",
+        "origin": "gee_import",
+        "peat_depth_m": null,
+        "pixel_count": 0,
+        "prediction_source": "dnbr_threshold_fallback",
+        "priority": "PRIORITY_2",
+        "priority_label": "Prioritas 2 - Sedang",
+        "severity": "Keparahan Sedang-Rendah",
+        "severity_class": 2,
+        "severity_color": "#eab308",
+        "severity_label": "Keparahan Sedang-Rendah",
+        "water_table_cm": null
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              114.117482118,
+              -2.362569197
+            ],
+            [
+              114.117482118,
+              -2.355
+            ],
+            [
+              114.12,
+              -2.355
+            ],
+            [
+              114.12,
+              -2.362569197
+            ],
+            [
+              114.117482118,
+              -2.362569197
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "area_by_class_ha": {},
+        "area_ha": 23.43970825496316,
+        "canal_distance_m": null,
+        "dnbr": null,
+        "event_id": "EVT-2026-9c2e2eb0-001",
+        "feature_means": {},
+        "id": "EVT-2026-9c2e2eb0-001-016",
+        "last_run_id": 47,
+        "model_confidence": null,
+        "model_run_id": 47,
+        "name": "Zona EVT-2026-9c2e2eb0-001-016",
+        "nbr_post": null,
+        "nbr_pre": null,
+        "ndvi": null,
+        "observed_at": "2026-08-23",
+        "origin": "gee_import",
+        "peat_depth_m": null,
+        "pixel_count": 0,
+        "prediction_source": "dnbr_threshold_fallback",
+        "priority": "PRIORITY_2",
+        "priority_label": "Prioritas 2 - Sedang",
+        "severity": "Keparahan Sedang-Rendah",
+        "severity_class": 2,
+        "severity_color": "#eab308",
+        "severity_label": "Keparahan Sedang-Rendah",
+        "water_table_cm": null
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              114.105,
+              -2.34
+            ],
+            [
+              114.12,
+              -2.34
+            ],
+            [
+              114.12,
+              -2.355
+            ],
+            [
+              114.117482118,
+              -2.355
+            ],
+            [
+              114.117482118,
+              -2.353586044
+            ],
+            [
+              114.108498965,
+              -2.353586044
+            ],
+            [
+              114.108498965,
+              -2.355
+            ],
+            [
+              114.105,
+              -2.355
+            ],
+            [
+              114.105,
+              -2.34
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "area_by_class_ha": {},
+        "area_ha": 261.10585423176883,
+        "canal_distance_m": null,
+        "dnbr": null,
+        "event_id": "EVT-2026-9c2e2eb0-001",
+        "feature_means": {},
+        "id": "EVT-2026-9c2e2eb0-001-017",
+        "last_run_id": 47,
+        "model_confidence": null,
+        "model_run_id": 47,
+        "name": "Zona EVT-2026-9c2e2eb0-001-017",
+        "nbr_post": null,
+        "nbr_pre": null,
+        "ndvi": null,
+        "observed_at": "2026-08-23",
+        "origin": "gee_import",
+        "peat_depth_m": null,
+        "pixel_count": 0,
+        "prediction_source": "dnbr_threshold_fallback",
+        "priority": "PRIORITY_2",
+        "priority_label": "Prioritas 2 - Sedang",
+        "severity": "Keparahan Sedang-Rendah",
+        "severity_class": 2,
+        "severity_color": "#eab308",
+        "severity_label": "Keparahan Sedang-Rendah",
+        "water_table_cm": null
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              114.105,
+              -2.326636586
+            ],
+            [
+              114.108498965,
+              -2.326636586
+            ],
+            [
+              114.108498965,
+              -2.325
+            ],
+            [
+              114.12,
+              -2.325
+            ],
+            [
+              114.12,
+              -2.331128162
+            ],
+            [
+              114.117482118,
+              -2.331128162
+            ],
+            [
+              114.117482118,
+              -2.335619739
+            ],
+            [
+              114.12,
+              -2.335619739
+            ],
+            [
+              114.12,
+              -2.34
+            ],
+            [
+              114.105,
+              -2.34
+            ],
+            [
+              114.105,
+              -2.326636586
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "area_by_class_ha": {},
+        "area_ha": 255.77854941327274,
+        "canal_distance_m": null,
+        "dnbr": null,
+        "event_id": "EVT-2026-9c2e2eb0-001",
+        "feature_means": {},
+        "id": "EVT-2026-9c2e2eb0-001-018",
+        "last_run_id": 47,
+        "model_confidence": null,
+        "model_run_id": 47,
+        "name": "Zona EVT-2026-9c2e2eb0-001-018",
+        "nbr_post": null,
+        "nbr_pre": null,
+        "ndvi": null,
+        "observed_at": "2026-08-23",
+        "origin": "gee_import",
+        "peat_depth_m": null,
+        "pixel_count": 0,
+        "prediction_source": "dnbr_threshold_fallback",
+        "priority": "PRIORITY_2",
+        "priority_label": "Prioritas 2 - Sedang",
+        "severity": "Keparahan Sedang-Rendah",
+        "severity_class": 2,
+        "severity_color": "#eab308",
+        "severity_label": "Keparahan Sedang-Rendah",
+        "water_table_cm": null
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              114.105,
+              -2.31
+            ],
+            [
+              114.112990542,
+              -2.31
+            ],
+            [
+              114.112990542,
+              -2.313161857
+            ],
+            [
+              114.117482118,
+              -2.313161857
+            ],
+            [
+              114.117482118,
+              -2.317653433
+            ],
+            [
+              114.12,
+              -2.317653433
+            ],
+            [
+              114.12,
+              -2.325
+            ],
+            [
+              114.108498965,
+              -2.325
+            ],
+            [
+              114.108498965,
+              -2.322145009
+            ],
+            [
+              114.105,
+              -2.322145009
+            ],
+            [
+              114.105,
+              -2.31
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "area_by_class_ha": {},
+        "area_ha": 223.27894435007275,
+        "canal_distance_m": null,
+        "dnbr": null,
+        "event_id": "EVT-2026-9c2e2eb0-001",
+        "feature_means": {},
+        "id": "EVT-2026-9c2e2eb0-001-019",
+        "last_run_id": 47,
+        "model_confidence": null,
+        "model_run_id": 47,
+        "name": "Zona EVT-2026-9c2e2eb0-001-019",
+        "nbr_post": null,
+        "nbr_pre": null,
+        "ndvi": null,
+        "observed_at": "2026-08-23",
+        "origin": "gee_import",
+        "peat_depth_m": null,
+        "pixel_count": 0,
+        "prediction_source": "dnbr_threshold_fallback",
+        "priority": "PRIORITY_2",
+        "priority_label": "Prioritas 2 - Sedang",
+        "severity": "Keparahan Sedang-Rendah",
+        "severity_class": 2,
+        "severity_color": "#eab308",
+        "severity_label": "Keparahan Sedang-Rendah",
+        "water_table_cm": null
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              114.105,
+              -2.304178704
+            ],
+            [
+              114.108498965,
+              -2.304178704
+            ],
+            [
+              114.108498965,
+              -2.30867028
+            ],
+            [
+              114.112990542,
+              -2.30867028
+            ],
+            [
+              114.112990542,
+              -2.31
+            ],
+            [
+              114.105,
+              -2.31
+            ],
+            [
+              114.105,
+              -2.304178704
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "area_by_class_ha": {},
+        "area_ha": 32.397827501407264,
+        "canal_distance_m": null,
+        "dnbr": null,
+        "event_id": "EVT-2026-9c2e2eb0-001",
+        "feature_means": {},
+        "id": "EVT-2026-9c2e2eb0-001-020",
+        "last_run_id": 47,
+        "model_confidence": null,
+        "model_run_id": 47,
+        "name": "Zona EVT-2026-9c2e2eb0-001-020",
+        "nbr_post": null,
+        "nbr_pre": null,
+        "ndvi": null,
+        "observed_at": "2026-08-23",
+        "origin": "gee_import",
+        "peat_depth_m": null,
+        "pixel_count": 0,
+        "prediction_source": "dnbr_threshold_fallback",
+        "priority": "PRIORITY_2",
+        "priority_label": "Prioritas 2 - Sedang",
+        "severity": "Keparahan Sedang-Rendah",
+        "severity_class": 2,
+        "severity_color": "#eab308",
+        "severity_label": "Keparahan Sedang-Rendah",
+        "water_table_cm": null
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              114.12,
+              -2.34
+            ],
+            [
+              114.121973695,
+              -2.34
+            ],
+            [
+              114.121973695,
+              -2.355
+            ],
+            [
+              114.12,
+              -2.355
+            ],
+            [
+              114.12,
+              -2.34
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "area_by_class_ha": {},
+        "area_ha": 36.41175800425783,
+        "canal_distance_m": null,
+        "dnbr": null,
+        "event_id": "EVT-2026-9c2e2eb0-001",
+        "feature_means": {},
+        "id": "EVT-2026-9c2e2eb0-001-021",
+        "last_run_id": 47,
+        "model_confidence": null,
+        "model_run_id": 47,
+        "name": "Zona EVT-2026-9c2e2eb0-001-021",
+        "nbr_post": null,
+        "nbr_pre": null,
+        "ndvi": null,
+        "observed_at": "2026-08-23",
+        "origin": "gee_import",
+        "peat_depth_m": null,
+        "pixel_count": 0,
+        "prediction_source": "dnbr_threshold_fallback",
+        "priority": "PRIORITY_2",
+        "priority_label": "Prioritas 2 - Sedang",
+        "severity": "Keparahan Sedang-Rendah",
+        "severity_class": 2,
+        "severity_color": "#eab308",
+        "severity_label": "Keparahan Sedang-Rendah",
+        "water_table_cm": null
+      },
+      "type": "Feature"
+    }
+  ],
+  "type": "FeatureCollection"
+}

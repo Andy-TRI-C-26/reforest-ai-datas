@@ -1,0 +1,60 @@
+{
+  "id": "EVT-2026-9c2e2eb0-001-001",
+  "name": "Zona EVT-2026-9c2e2eb0-001-001",
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          114.068074777,
+          -2.331128162
+        ],
+        [
+          114.068074777,
+          -2.325
+        ],
+        [
+          114.072566354,
+          -2.325
+        ],
+        [
+          114.072566354,
+          -2.326636586
+        ],
+        [
+          114.075,
+          -2.326636586
+        ],
+        [
+          114.075,
+          -2.331128162
+        ],
+        [
+          114.068074777,
+          -2.331128162
+        ]
+      ]
+    ]
+  },
+  "area_ha": 47.29777187786847,
+  "nbr_pre": null,
+  "nbr_post": null,
+  "dnbr": null,
+  "ndvi": null,
+  "peat_depth_m": null,
+  "canal_distance_m": null,
+  "water_table_cm": null,
+  "priority": "PRIORITY_2",
+  "severity": "Keparahan Sedang-Rendah",
+  "observed_at": "2026-08-23",
+  "model_confidence": null,
+  "pixel_count": 0,
+  "prediction_source": "dnbr_threshold_fallback",
+  "model_run_id": 47,
+  "origin": "gee_import",
+  "event_id": "EVT-2026-9c2e2eb0-001",
+  "severity_class": 2,
+  "feature_means": {},
+  "area_by_class_ha": {},
+  "last_run_id": 47
+}

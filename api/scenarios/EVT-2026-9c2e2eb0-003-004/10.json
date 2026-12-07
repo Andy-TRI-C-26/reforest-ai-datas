@@ -1,0 +1,11 @@
+{
+  "zone_id": "EVT-2026-9c2e2eb0-003-004",
+  "year": 10,
+  "burn_scar_opacity": 0.15000000000000002,
+  "vegetation_scale": 1.1339256685965124,
+  "canal_blocks_visible": false,
+  "restored_tree_count": 6225,
+  "canopy_recovery_percent": 84.0,
+  "carbon_sequestration_t_per_ha": 11.672973676305729,
+  "water_table_cm": null
+}

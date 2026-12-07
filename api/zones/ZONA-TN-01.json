@@ -1,0 +1,59 @@
+{
+  "id": "ZONA-TN-01",
+  "name": "Block Gambut Utara",
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -114.065,
+          -2.337
+        ],
+        [
+          -114.046,
+          -2.337
+        ],
+        [
+          -114.047,
+          -2.352
+        ],
+        [
+          -114.066,
+          -2.353
+        ],
+        [
+          -114.065,
+          -2.337
+        ]
+      ]
+    ]
+  },
+  "area_ha": 361.59183225297295,
+  "nbr_pre": 0.72,
+  "nbr_post": -0.08,
+  "dnbr": 0.8,
+  "ndvi": 0.18,
+  "peat_depth_m": 4.2,
+  "canal_distance_m": 280.0,
+  "water_table_cm": -86.0,
+  "priority": "PRIORITY_3",
+  "severity": "Tidak Terbakar",
+  "observed_at": "2026-11-23",
+  "model_confidence": 0.894,
+  "pixel_count": 0,
+  "prediction_source": "dnbr_threshold_fallback",
+  "model_run_id": 47,
+  "class_share": [
+    0.7333,
+    0.2667,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "origin": "seed_demo",
+  "dnbr_mean": 0.8,
+  "severity_class": 0,
+  "feature_means": {},
+  "area_by_class_ha": {},
+  "last_run_id": 47
+}

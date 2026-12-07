@@ -1,0 +1,30 @@
+{
+  "zone_id": "ZONA-TN-04",
+  "strategy": "Enrichment Planting",
+  "species": [
+    {
+      "latin_name": "Shorea balangeran",
+      "common_name": "Belangeran",
+      "seedlings_per_ha": 400
+    },
+    {
+      "latin_name": "Dyera polyphylla",
+      "common_name": "Jelutung Rawa",
+      "seedlings_per_ha": 350
+    }
+  ],
+  "seedlings_per_ha": 750,
+  "total_seedlings": 163729,
+  "actions": [
+    {
+      "step": 1,
+      "action": "Lakukan penanaman pengayaan",
+      "target_year": 1
+    },
+    {
+      "step": 2,
+      "action": "Pantau tinggi muka air tanah",
+      "target_year": 1
+    }
+  ]
+}

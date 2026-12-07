@@ -1,0 +1,5 @@
+{
+  "crs": "EPSG:4326",
+  "id": "rgb",
+  "name": "True color satellite imagery"
+}
